@@ -72,6 +72,9 @@ node_filesystem_avail_bytes{mountpoint="/"} IS BELOW 1073741824
 
 <img width="1849" height="703" alt="image" src="https://github.com/user-attachments/assets/d958dcb8-ec7d-4a7d-b3c7-dc71bf48d50b" />
 
+### Alerting
+
 <img width="1054" height="790" alt="image" src="https://github.com/user-attachments/assets/ad9c47de-1eda-45cf-9a64-ea8c0628f02d" />
 
 ## Задание 4
+
