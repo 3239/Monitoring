@@ -58,18 +58,20 @@ node_load1 > 4
 
  - Critical: Количество свободной оперативной памяти
 ```
-node_memory_MemAvailable_bytes / node_memory_MemTotal_bytes * 100 < 10
+node_memory_MemAvailable_bytes IS BELOW 524288000
 ```
-<img width="1844" height="834" alt="image" src="https://github.com/user-attachments/assets/8055d2bb-8ae2-42fe-ae26-4dd854af7f95" />
+<img width="1837" height="913" alt="image" src="https://github.com/user-attachments/assets/4ff0efc5-043f-4bd6-912e-142570b40832" />
 
  Critical: Количество места на файловой системе
 ```
-node_filesystem_avail_bytes{mountpoint="/", fstype!~"tmpfs|overlay"} / node_filesystem_size_bytes{mountpoint="/", fstype!~"tmps|overlay"} * 100 < 15
+node_filesystem_avail_bytes{mountpoint="/"} IS BELOW 1073741824
 ```
-<img width="1857" height="832" alt="image" src="https://github.com/user-attachments/assets/d49a4f88-7cae-4230-916e-b762390526d4" />
+<img width="1854" height="964" alt="image" src="https://github.com/user-attachments/assets/ebb43e16-d199-45c5-98fd-8c36197393b5" />
 
 ### Dashboard
 
-<img width="1841" height="791" alt="image" src="https://github.com/user-attachments/assets/809c630e-eedc-4887-9f7a-62770da5a4b3" />
+<img width="1849" height="703" alt="image" src="https://github.com/user-attachments/assets/d958dcb8-ec7d-4a7d-b3c7-dc71bf48d50b" />
+
+<img width="1054" height="790" alt="image" src="https://github.com/user-attachments/assets/ad9c47de-1eda-45cf-9a64-ea8c0628f02d" />
 
 ## Задание 4
