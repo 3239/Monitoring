@@ -76,5 +76,6 @@ node_filesystem_avail_bytes{mountpoint="/"} IS BELOW 1073741824
 
 <img width="1054" height="790" alt="image" src="https://github.com/user-attachments/assets/ad9c47de-1eda-45cf-9a64-ea8c0628f02d" />
 
-## Задание 4
+## Задание 4: Ссылка на JSON Model my Dashboard
 
+https://github.com/3239/Monitoring/blob/e22ef7919556399c4a598247c39e4f562158bb48/dashboard.json
