@@ -10,7 +10,11 @@
 
 ## Задание 2
 
- - 1
+ - Index-patterns
+ <img width="1392" height="874" alt="image" src="https://github.com/user-attachments/assets/cd8e0721-0215-4902-be47-8170b9f06d7f" />
+
+ <img width="1846" height="1020" alt="image" src="https://github.com/user-attachments/assets/a9a8cf2d-50ab-4b74-a199-302bdc4f08c0" />
+
  - 2
  - 3
  - 4
