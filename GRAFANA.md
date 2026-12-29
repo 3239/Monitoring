@@ -16,19 +16,25 @@
 
  - CPULA 1/5/15
 ```
-100 - (avg by (instance) (rate(node_cpu_seconds_total{mode="idle"}[5m])) * 100)
+node_load1
+```
+```
+node_load5
+```
+```
+node_load15
 ```
 <img width="1845" height="962" alt="image" src="https://github.com/user-attachments/assets/51758bb5-5dc7-47b2-98b3-8afb17715278" />
 
  - Количество свободной оперативной памяти
 ```
-100 - (avg by (instance) (rate(node_cpu_seconds_total{mode="idle"}[5m])) * 100)
+node_memory_MemAvailable_bytes
 ```
 <img width="1844" height="834" alt="image" src="https://github.com/user-attachments/assets/8055d2bb-8ae2-42fe-ae26-4dd854af7f95" />
 
  - Количество места на файловой системе
 ```
-100 - (avg by (instance) (rate(node_cpu_seconds_total{mode="idle"}[5m])) * 100)
+node_filesystem_avail_bytes{mountpoint="/"}
 ```
 <img width="1857" height="832" alt="image" src="https://github.com/user-attachments/assets/d49a4f88-7cae-4230-916e-b762390526d4" />
 
